@@ -1,0 +1,41 @@
+############## BASELINE ###############
+
+## baseline(ECE511_TITANV-SASS) rodinia-3.1 
+
+./util/job_launching/run_simulations.py \
+-B ece511-rodinia-3.1 \
+-C ECE511_TITANV-SASS \
+-T ./hw_run/rodinia-3.1/11.0 \
+-N ece511-rodinia-baseline
+
+# get stats
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS -B ece511-rodinia-3.1 > ece511_rodinia-3.1.stats.csv
+
+
+## baseline(ECE511_TITANV-SASS) parboil 
+
+./util/job_launching/run_simulations.py \
+-B ece511-parboil \
+-C ECE511_TITANV-SASS \
+-T ./hw_run/parboil/11.0 \
+-N ece511-parboil-baseline
+
+# get stats
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS -B ece511-parboil > ece511_parboil.stats.csv
+
+
+## baseline(ECE511_TITANV-SASS) polybench 
+
+./util/job_launching/run_simulations.py \
+-B ece511-polybench \
+-C ECE511_TITANV-SASS \
+-T ./hw_run/polybench/11.0 \
+-N ece511-polybench-baseline
+
+# get stats
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS -B ece511-polybench > ece511_polybench.stats.csv
+
+
+### monitor 
+
+./util/job_launching/monitor_func_test.py -v -N <jobname> 
