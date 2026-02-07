@@ -1,0 +1,130 @@
+SM_60
+ece511-rodinia-3.1
+Run:
+./util/job_launching/run_simulations.py -B ece511-rodinia-3.1 -C ECE511_TITANV-SASS-SM_60 -T ./hw_run/rodinia-3.1/11.0 -N ece511-rodinia-3.1-SM_60
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_60 -B ece511-rodinia-3.1 > ece511_rodinia-3.1-SM_60.stats.csv
+
+ece511-parboil
+Run:
+./util/job_launching/run_simulations.py -B ece511-parboil -C ECE511_TITANV-SASS-SM_60 -T ./hw_run/parboil/11.0 -N ece511-parboil-SM_60
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_60 -B ece511-parboil > ece511_parboil-SM_60.stats.csv
+
+ece511-polybench
+Run:
+./util/job_launching/run_simulations.py -B ece511-polybench -C ECE511_TITANV-SASS-SM_60 -T ./hw_run/polybench/11.0 -N ece511-polybench-SM_60
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_60 -B ece511-polybench > ece511_polybench-SM_60.stats.csv
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+SM_100
+ece511-rodinia-3.1
+Run:
+./util/job_launching/run_simulations.py -B ece511-rodinia-3.1 -C ECE511_TITANV-SASS-SM_100 -T ./hw_run/rodinia-3.1/11.0 -N ece511-rodinia-3.1-SM_100
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_100 -B ece511-rodinia-3.1 > ece511_rodinia-3.1-SM_100.stats.csv
+
+ece511-parboil
+Run:
+./util/job_launching/run_simulations.py -B ece511-parboil -C ECE511_TITANV-SASS-SM_100 -T ./hw_run/parboil/11.0 -N ece511-parboil-SM_100
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_100 -B ece511-parboil > ece511_parboil-SM_100.stats.csv
+
+ece511-polybench
+Run:
+./util/job_launching/run_simulations.py -B ece511-polybench -C ECE511_TITANV-SASS-SM_100 -T ./hw_run/polybench/11.0 -N ece511-polybench-SM_100
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_100 -B ece511-polybench > ece511_polybench-SM_100.stats.csv
+
+
+
+
+
+
+
+
+SM_120
+ece511-rodinia-3.1
+Run:
+./util/job_launching/run_simulations.py -B ece511-rodinia-3.1 -C ECE511_TITANV-SASS-SM_120 -T ./hw_run/rodinia-3.1/11.0 -N ece511-rodinia-3.1-SM_120
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_120 -B ece511-rodinia-3.1 > ece511_rodinia-3.1-SM_120.stats.csv
+
+ece511-parboil
+Run:
+./util/job_launching/run_simulations.py -B ece511-parboil -C ECE511_TITANV-SASS-SM_120 -T ./hw_run/parboil/11.0 -N ece511-parboil-SM_120
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_120 -B ece511-parboil > ece511_parboil-SM_120.stats.csv
+
+ece511-polybench
+Run:
+./util/job_launching/run_simulations.py -B ece511-polybench -C ECE511_TITANV-SASS-SM_120 -T ./hw_run/polybench/11.0 -N ece511-polybench-SM_120
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_120 -B ece511-polybench > ece511_polybench-SM_120.stats.csv
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SM_160
+ece511-rodinia-3.1
+Run:
+./util/job_launching/run_simulations.py -B ece511-rodinia-3.1 -C ECE511_TITANV-SASS-SM_160 -T ./hw_run/rodinia-3.1/11.0 -N ece511-rodinia-3.1-SM_160
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_160 -B ece511-rodinia-3.1 > ece511_rodinia-3.1-SM_160.stats.csv
+
+ece511-parboil
+Run:
+./util/job_launching/run_simulations.py -B ece511-parboil -C ECE511_TITANV-SASS-SM_160 -T ./hw_run/parboil/11.0 -N ece511-parboil-SM_160
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_160 -B ece511-parboil > ece511_parboil-SM_160.stats.csv
+
+ece511-polybench
+Run:
+./util/job_launching/run_simulations.py -B ece511-polybench -C ECE511_TITANV-SASS-SM_160 -T ./hw_run/polybench/11.0 -N ece511-polybench-SM_160
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_160 -B ece511-polybench > ece511_polybench-SM_160.stats.csv
+
+
+
+
+
+
+
+
+
+
+
+SM_200
+ece511-rodinia-3.1
+Run:
+./util/job_launching/run_simulations.py -B ece511-rodinia-3.1 -C ECE511_TITANV-SASS-SM_200 -T ./hw_run/rodinia-3.1/11.0 -N ece511-rodinia-3.1-SM_200
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_200 -B ece511-rodinia-3.1 > ece511_rodinia-3.1-SM_200.stats.csv
+
+ece511-parboil
+Run:
+./util/job_launching/run_simulations.py -B ece511-parboil -C ECE511_TITANV-SASS-SM_200 -T ./hw_run/parboil/11.0 -N ece511-parboil-SM_200
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_200 -B ece511-parboil > ece511_parboil-SM_200.stats.csv
+
+ece511-polybench
+Run:
+./util/job_launching/run_simulations.py -B ece511-polybench -C ECE511_TITANV-SASS-SM_200 -T ./hw_run/polybench/11.0 -N ece511-polybench-SM_200
+Get stats:
+./util/job_launching/get_stats.py -C ECE511_TITANV-SASS-SM_200 -B ece511-polybench > ece511_polybench-SM_200.stats.csv

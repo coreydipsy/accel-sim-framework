@@ -364,7 +364,7 @@ class ConfigurationSpec:
                             "SUBDIR":this_run_dir,
                             "OPENCL_REMOTE_GPU_HOST":os.getenv("OPENCL_REMOTE_GPU_HOST"),
                             "BENCHMARK_SPECIFIC_COMMAND":benchmark_command_line,
-                            "PATH":os.getenv("PATH"),
+                            "PATH":f'\'{os.getenv("PATH")}\'',
                             "EXEC_NAME":exec_name,
                             "QUEUE_NAME":queue_name,
                             "COMMAND_LINE":txt_args,
